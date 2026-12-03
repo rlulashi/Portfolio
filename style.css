@@ -55,7 +55,7 @@ nav a:hover {
     background-color: #010d23;
     color: white;
     text-align: center;
-    padding: 100px 20px;
+    padding: 80px 20px;
 }
 
 .hero h1 {
@@ -77,11 +77,32 @@ nav a:hover {
     background-color: #1d4ed8;
 }
 
+    .profile-pic {
+        width: 250px;
+        height: 250px;
+        border-radius: 50%;
+        object-fit: cover;
+        object-position: center;
+        border: 3px solid #ffffff;
+
+    }
+
+
 /* Content sections */
 .content {
     margin: 35px auto;
     padding: 35px;
     background: rgb(6, 0, 66);
+    color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.bio {
+    font-size: clamp(1rem, 1.25vw, 2rem);
+    margin: 35px auto;
+    padding: 35px;
+    background: #010d23;
     color: white;
     border-radius: 10px;
     box-shadow: 0 4px 12px rgba(0,0,0,0.06);
@@ -117,4 +138,5 @@ footer {
         margin: 20px 15px;
         padding: 24px;
     }
+
 }
