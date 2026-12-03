@@ -17,13 +17,6 @@ body {
     line-height: 1.6;
 }
 
-img, video, iframe {
-    max-width: 100%;
-    height: auto;
-    display: block;
-}
-
-
 /* Navigation */
 header {
     background-color: #010d23;
@@ -145,5 +138,20 @@ footer {
         margin: 20px 15px;
         padding: 20px;
     }
+    
+    /* Fix formatting for mobile browsers */
 
+    img, video, iframe {
+    max-width: 100%;
+    height: auto;
+    }
+
+        [style*="display: flex"] {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+    }
+
+    [style*="display: flex"] > * {
+        max-width: 100%;
+    }
 }
