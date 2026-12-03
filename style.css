@@ -17,6 +17,13 @@ body {
     line-height: 1.6;
 }
 
+img, video, iframe {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+
 /* Navigation */
 header {
     background-color: #010d23;
@@ -134,9 +141,9 @@ footer {
         padding: 60px 20px;
     }
 
-    .content {
+    .content, .bio {
         margin: 20px 15px;
-        padding: 24px;
+        padding: 20px;
     }
 
 }
